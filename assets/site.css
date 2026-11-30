@@ -787,3 +787,18 @@ h1,h2,h3,h4,.story,.wordmark,.rail-story span,.rail-list a,.topic-links,.rail-li
 /* the wider letters need a little more room: the opening headline and the footer links */
 @media (min-width:900px){.hero{max-width:920px}.hero .intro{max-width:620px}}
 .footer-nav{max-width:520px}
+
+/* ===== Curved, clean finish, 30 November 2026 (late afternoon) =====
+   The owner asked for every square box on all five sites to have curved corners rather than be
+   taken away. Story cards, panels, quotes and the letter keep their oak fill with 18px corners,
+   pictures 12px, and buttons, search and form fields are fully rounded. */
+.feature-grid li,.issue-page .contents-plain li,.ecard,.lcard,.qa,.r-src,.ann--page,.details,.letter,.prose blockquote,.supop{border-radius:18px}
+.feature-grid li{overflow:hidden}
+.cover-pic,.cover-pic img{border-radius:12px;overflow:hidden}
+.btn{border-radius:999px;padding:0 var(--s4)}
+.field input,.field select,.nl input,.search-form input,.site-search,.site-search input,.site-search button{border-radius:999px}
+.field input,.field select,.nl input,.search-form input{padding-left:20px;padding-right:20px}
+.site-search input{padding-left:18px}
+.mf textarea{border-radius:18px}
+.site-search{background:rgba(22,22,26,.06);padding:4px}
+.site-search input{border:0;background:transparent}
