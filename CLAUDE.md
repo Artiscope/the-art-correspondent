@@ -60,14 +60,12 @@ in the repository, so there is nothing to edit by hand.
   buttons and forms. Labels are plain words in sentence case, with no
   spaced-out capitals, diamonds, italic numbers or Roman numerals. The line
   under the lead photograph is in Newsreader italic, not a handwriting font.
-- Quiet and text-led: centred openings, one burgundy band, a dark footer.
-- An open page (owner's request, 30 November 2026, so all five sites
-  match): no square boxes or oak-filled cards. Story cards, panels and the
-  letter sign-up sit on the cream page, held apart by space. The main
-  action is a rounded lozenge, other actions are underlined words, quotes
-  sit beside a burgundy rule, and search and form fields are soft rounded
-  wells. The styles are in the "An open page" block at the end of
-  `assets/site.css`. Content shows straight away: the old fade-up was removed on 27 November 2026 because it left pages looking empty while they loaded.
+- Quiet and text-led: centred openings, one oak band, a dark footer.
+- Curved corners (owner's request, 30 November 2026, the same on all five
+  sites): boxes stay, never square. Story cards in pale oak, panels, quotes
+  and the letter sign-up have 18px corners, pictures 12px, and buttons,
+  search and form fields are fully rounded. The styles are in the "Curved,
+  clean finish" block at the end of `assets/site.css`. Content shows straight away: the old fade-up was removed on 27 November 2026 because it left pages looking empty while they loaded.
 - Logo: the nib, beside the name. Its files are in `assets/brand/` and its
   outline is `site.mark` in `data/content.json`. Leave it alone unless the
   owner asks.

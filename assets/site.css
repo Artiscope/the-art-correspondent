@@ -788,25 +788,17 @@ h1,h2,h3,h4,.story,.wordmark,.rail-story span,.rail-list a,.topic-links,.rail-li
 @media (min-width:900px){.hero{max-width:920px}.hero .intro{max-width:620px}}
 .footer-nav{max-width:520px}
 
-/* ===== An open page, 30 November 2026 (afternoon) =====
-   The owner asked for all five sites to be uniform, with no square boxes. Story cards and
-   panels lose their oak fill and sit on the cream page, held apart by space. The main action
-   is a rounded lozenge; other actions stay underlined words. Search and sign-up fields are soft
-   rounded wells. Quotes sit beside a burgundy rule instead of in a box. */
-.feature-grid li,.feature-grid li:hover,.issue-page .contents-plain li,.issue-page .contents-plain li:hover,.ecard,.lcard,.qa,.ann--page,.details,.letter{background:none;border-radius:0;box-shadow:none;translate:none}
-.feature-grid li,.issue-page .contents-plain li,.ecard,.lcard,.details{padding:0}
-.feature-grid{column-gap:var(--s5);row-gap:var(--s5)}
-.feature-grid li:hover h3,.feature-grid li:hover h2{text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:.16em}
-.letter{padding-inline:var(--side)}
+/* ===== Curved, clean finish, 30 November 2026 (late afternoon) =====
+   The owner asked for every square box on all five sites to have curved corners rather than be
+   taken away. Story cards, panels, quotes and the letter keep their oak fill with 18px corners,
+   pictures 12px, and buttons, search and form fields are fully rounded. */
+.feature-grid li,.issue-page .contents-plain li,.ecard,.lcard,.qa,.r-src,.ann--page,.details,.letter,.prose blockquote,.supop{border-radius:18px}
+.feature-grid li{overflow:hidden}
+.cover-pic,.cover-pic img{border-radius:12px;overflow:hidden}
 .btn{border-radius:999px;padding:0 var(--s4)}
-.prose blockquote{background:none;padding:var(--s1) 0 var(--s1) var(--s3);border-left:3px solid var(--accent)}
-
-/* Fields: soft rounded wells, no hard outline */
-.field input,.field select,.nl input,.search-form input{border:0;border-radius:999px;background:rgba(22,22,26,.06);padding-left:20px;padding-right:20px}
-.mf textarea{border:0;border-radius:20px;background:rgba(22,22,26,.06)}
-.on-band .nl input,.supop .nl input{background:rgba(243,235,221,.14)}
-.site-search{border-radius:999px;background:rgba(22,22,26,.06);padding-right:6px}
-.site-search input{border:0;background:transparent;border-radius:999px;padding-left:18px}
-.site-search button{background:none;color:var(--ink);border-radius:999px}
-.site-search button:hover{background:none;color:var(--accent)}
-.card-pic,.feature-grid .card-pic{width:100%;margin:0 0 var(--s3);border-radius:2px}
+.field input,.field select,.nl input,.search-form input,.site-search,.site-search input,.site-search button{border-radius:999px}
+.field input,.field select,.nl input,.search-form input{padding-left:20px;padding-right:20px}
+.site-search input{padding-left:18px}
+.mf textarea{border-radius:18px}
+.site-search{background:rgba(22,22,26,.06);padding:4px}
+.site-search input{border:0;background:transparent}
