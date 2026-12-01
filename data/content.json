@@ -4815,6 +4815,278 @@
       "hidden": false
     },
     {
+      "slug": "gustav-klimt",
+      "name": "Gustav Klimt",
+      "line": "Our reporting on Gustav Klimt: the Vienna Secession, gold leaf and the paintings that led the 2025 auction season.",
+      "about": "<p>A Viennese painter, born in 1862, the son of an engraver. He trained with his brother Ernst at the School of Applied Arts, and the two painted ceilings on the history of theatre for the Burgtheater. In 1897 he left the Künstlerhaus and co-founded the Vienna Secession, becoming its first president.</p><p>From around 1901 he set real gold leaf and other metals into his pictures, looking to Byzantine mosaics and Japanese art. <i>Judith I</i> and <i>The Kiss</i> hang in the Belvedere. He died in Vienna in 1918. In 2025 he sold more at auction than any other artist, according to Artprice.</p>",
+      "details": [
+        [
+          "Born",
+          "1862"
+        ],
+        [
+          "Died",
+          "Vienna, 1918"
+        ],
+        [
+          "Known for",
+          "Gold-leaf paintings and the Vienna Secession"
+        ]
+      ],
+      "image": "",
+      "alt": "",
+      "credit": "",
+      "sources": [
+        {
+          "title": "Who Was Gustav Klimt?",
+          "publisher": "Belvedere, Vienna",
+          "date": "",
+          "href": "https://www.belvedere.at/en/stories/who-was-gustav-klimt"
+        },
+        {
+          "title": "Why did Gustav Klimt use gold?",
+          "publisher": "Belvedere, Vienna",
+          "date": "",
+          "href": "https://www.belvedere.at/en/stories/why-did-gustav-klimt-use-gold"
+        },
+        {
+          "title": "The Art Market in 2025 (PDF report)",
+          "publisher": "Artprice",
+          "date": "",
+          "href": "https://imgpublic.artprice.com/pdf/the-art-market-in-2025.pdf"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "roy-lichtenstein",
+      "name": "Roy Lichtenstein",
+      "line": "Our reporting on Roy Lichtenstein: comic strips, printed dots and Pop art painted by hand.",
+      "about": "<p>A New York painter, born in 1923. He studied with Reginald Marsh at the Art Students League and at Ohio State University, taking his first degree in 1946 after three years in the Army in Europe.</p><p>From 1961 he painted pictures taken from comics and advertisements, copying the look of cheap printing: the dots laid through a stencil, heavy black outlines, flat colour. <i>Drowning Girl</i> (1963) is at MoMA. He died in New York in 1997.</p>",
+      "details": [
+        [
+          "Born",
+          "New York City, 1923"
+        ],
+        [
+          "Died",
+          "New York City, 1997"
+        ],
+        [
+          "Known for",
+          "Pop paintings taken from comics and adverts"
+        ]
+      ],
+      "image": "",
+      "alt": "",
+      "credit": "",
+      "sources": [
+        {
+          "title": "Roy Lichtenstein",
+          "publisher": "Whitney Museum of American Art",
+          "date": "",
+          "href": "https://whitney.org/artists/779"
+        },
+        {
+          "title": "Roy Lichtenstein",
+          "publisher": "Smithsonian American Art Museum",
+          "date": "",
+          "href": "https://americanart.si.edu/node/4047"
+        },
+        {
+          "title": "The Art Market in 2025 (PDF report)",
+          "publisher": "Artprice",
+          "date": "",
+          "href": "https://imgpublic.artprice.com/pdf/the-art-market-in-2025.pdf"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "rene-magritte",
+      "name": "René Magritte",
+      "line": "Our reporting on René Magritte: Brussels, Paris and the everyday made strange.",
+      "about": "<p>A Belgian painter, 1898 to 1967, who studied at the Académie Royale des Beaux-Arts in Brussels. He started out with Cubism and Futurism, then spent the years 1927 to 1930 in Paris, where he was central to the Surrealist group.</p><p>MoMA describes his manner as deadpan: ordinary things painted plainly, then set in impossible places. MoMA's catalogue quotes his remark that in his pictures everyday objects shriek out loud.</p>",
+      "details": [
+        [
+          "Born",
+          "Belgium, 1898"
+        ],
+        [
+          "Died",
+          "1967"
+        ],
+        [
+          "Known for",
+          "Surrealist paintings of ordinary things in strange places"
+        ]
+      ],
+      "image": "",
+      "alt": "",
+      "credit": "",
+      "sources": [
+        {
+          "title": "Research guide: René Magritte (PDF)",
+          "publisher": "Jordan Schnitzer Museum of Art",
+          "date": "",
+          "href": "https://jsma.uoregon.edu/sites/default/files/2025-03/jsma-research-guide-rene-magritte.pdf"
+        },
+        {
+          "title": "Magritte: The Mystery of the Ordinary, 1926 to 1938 (catalogue preview, PDF)",
+          "publisher": "The Museum of Modern Art",
+          "date": "",
+          "href": "https://www.moma.org/momaorg/shared/pdfs/docs/publication_pdf/3187/MoMA_Magritte_PREVIEW.pdf"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "claude-monet",
+      "name": "Claude Monet",
+      "line": "Our reporting on Claude Monet: Impressionism, painting outdoors and the garden at Giverny.",
+      "about": "<p>A French painter, born in Paris in 1840 and raised in Le Havre, where Eugène Boudin encouraged him to paint outdoors. His <i>Impression, Sunrise</i> (1873) was shown at the independent exhibition of 1874 and gave the Impressionists their name.</p><p>In the 1890s he painted the same haystacks and the same cathedral front again and again through the day. He moved to Giverny in 1883 and made the garden and water-lily pond he painted for the rest of his life. He died there in 1926, aged 86.</p>",
+      "details": [
+        [
+          "Born",
+          "Paris, 1840"
+        ],
+        [
+          "Died",
+          "Giverny, 1926"
+        ],
+        [
+          "Known for",
+          "Impressionism, series paintings and water lilies"
+        ]
+      ],
+      "image": "",
+      "alt": "",
+      "credit": "",
+      "sources": [
+        {
+          "title": "Claude Monet (1840 to 1926)",
+          "publisher": "The Metropolitan Museum of Art",
+          "date": "",
+          "href": "https://www.metmuseum.org/essays/claude-monet-1840-1926"
+        },
+        {
+          "title": "Claude Monet, biography",
+          "publisher": "Musée des impressionnismes Giverny",
+          "date": "",
+          "href": "https://www.mdig.fr/en/discover-the-museum/explore-impressionism/artists/claude-monet-biography/"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "henri-matisse",
+      "name": "Henri Matisse",
+      "line": "Our reporting on Henri Matisse: Fauvism, the Nice years and the late cut-outs.",
+      "about": "<p>A French painter, born in Le Cateau-Cambrésis on 31 December 1869. He was a law clerk who took up painting at 19 while recovering from appendicitis, then studied with Gustave Moreau.</p><p>His summers in Saint-Tropez and Collioure in 1904 and 1905 produced pictures of clashing colour, and critics called the group fauves, wild beasts. He lived in Nice from 1917 to 1930. In his seventies, unable to paint at the easel, he cut shapes from painted paper, which became <i>Jazz</i> (1947) and the designs for the chapel at Vence. He died in 1954.</p>",
+      "details": [
+        [
+          "Born",
+          "Le Cateau-Cambrésis, 1869"
+        ],
+        [
+          "Died",
+          "1954"
+        ],
+        [
+          "Known for",
+          "Flat, bold colour and paper cut-outs"
+        ]
+      ],
+      "image": "",
+      "alt": "",
+      "credit": "",
+      "sources": [
+        {
+          "title": "About Matisse",
+          "publisher": "The Museum of Modern Art",
+          "date": "",
+          "href": "https://www.moma.org/interactives/exhibitions/2014/matisse/about-matisse.html"
+        },
+        {
+          "title": "Henri Matisse",
+          "publisher": "National Gallery of Art, Washington",
+          "date": "",
+          "href": "https://nga.gov/collection/artist-info.1706.html"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "marc-chagall",
+      "name": "Marc Chagall",
+      "line": "Our reporting on Marc Chagall: Vitebsk, Paris and pictures built from memory.",
+      "about": "<p>A painter, printmaker and designer, born in Vitebsk, now in Belarus, in 1887. He grew up in a Hasidic Jewish community and moved to Paris in 1910, living at La Ruche, a building of artists' studios.</p><p>His pictures are put together from feeling and memory rather than logic: in <i>I and the Village</i> (1911, MoMA) a cow and a peasant gaze at each other while houses stand upside down. He also designed for the stage, etched the Bible and made stained glass. He died in Saint-Paul in the south of France in 1985.</p>",
+      "details": [
+        [
+          "Born",
+          "Vitebsk, 1887"
+        ],
+        [
+          "Died",
+          "Saint-Paul, France, 1985"
+        ],
+        [
+          "Known for",
+          "Painting, prints and stained glass"
+        ]
+      ],
+      "image": "",
+      "alt": "",
+      "credit": "",
+      "sources": [
+        {
+          "title": "Marc Chagall",
+          "publisher": "Britannica",
+          "date": "",
+          "href": "https://www.britannica.com/biography/Marc-Chagall"
+        },
+        {
+          "title": "Marc Chagall, I and the Village",
+          "publisher": "The Museum of Modern Art",
+          "date": "",
+          "href": "https://www.moma.org/collection/works/78984"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "slug": "mark-rothko",
+      "name": "Mark Rothko",
+      "line": "Our reporting on Mark Rothko: from myth to colour, and the stacked bands that came to stand for Color Field painting.",
+      "about": "<p>An American painter, born in Dvinsk, then in the Russian Empire and now Daugavpils in Latvia, in 1903. He emigrated to the United States at the age of ten.</p><p>His early pictures drew on myths and totems. By the late 1940s he had turned to pure abstraction: soft bands of colour stacked one above another and laid in thin veils, as in <i>Four Darks in Red</i> (1958) at the Whitney. He died in 1970.</p>",
+      "details": [
+        [
+          "Born",
+          "Dvinsk, now Daugavpils, Latvia, 1903"
+        ],
+        [
+          "Died",
+          "1970"
+        ],
+        [
+          "Known for",
+          "Abstract paintings of stacked colour"
+        ]
+      ],
+      "image": "",
+      "alt": "",
+      "credit": "",
+      "sources": [
+        {
+          "title": "Mark Rothko",
+          "publisher": "Whitney Museum of American Art",
+          "date": "",
+          "href": "https://whitney.org/artists/1132"
+        }
+      ],
+      "hidden": false
+    },
+    {
       "slug": "artist-studios",
       "name": "Artist studios",
       "line": "How artists work: the creative process, the materials they choose and their working methods.",
